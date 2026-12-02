@@ -1,1 +1,1 @@
-fc5b7d6a024ad232394b9b7da1df14be77cd99c48bf75097ebe82eb51ad9e5ac  MyCarRoutine-0.9.5.apk
+9651eb8eb9f281e11542d69310ef1454296ff509f17d98d6a07ac05bcb3d8559  MyCarRoutine-0.9.6.apk
